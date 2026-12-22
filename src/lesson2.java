@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class Lesson_1 {
+public class lesson2 {
     public static void main(String[] args) {
         printThreeWords();
         summa();
@@ -94,48 +94,53 @@ public class Lesson_1 {
             return false;
         }
     }
+
     public static void massiv() {
-        int[] arr={1,1,0,0,1,0,1,1,0,0};
-        for (int i=0; i<arr.length; i++) {
-            if(arr[i]==0){
-                arr[i]=1;
+        int[] arr = { 1, 1, 0, 0, 1, 0, 1, 1, 0, 0 };
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] == 0) {
+                arr[i] = 1;
             } else {
-                arr[i]=0;
+                arr[i] = 0;
             }
         }
         System.out.println(Arrays.toString(arr));
     }
+
     public static void massiv100() {
         int[] arr = new int[100];
-        for (int i=0; i<arr.length; i++) {
-            arr[i]= i+1;
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = i + 1;
         }
         System.out.println(Arrays.toString(arr));
     }
+
     public static void massivParagraph12() {
-        int[] arr = {1, 5, 3, 2, 11, 4, 5, 2, 4, 8, 9, 1};
-        for (int i=0; i<arr.length; i++) {
-              if (arr[i]<6) {
-                arr[i]=arr[i]*2;
-              }          
+        int[] arr = { 1, 5, 3, 2, 11, 4, 5, 2, 4, 8, 9, 1 };
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] < 6) {
+                arr[i] = arr[i] * 2;
+            }
         }
         System.out.println(Arrays.toString(arr));
     }
+
     public static void massivDiagonal() {
-        int size=3;
-        int [][] matrix=new int[size][size];
-        for (int i=0; i< size; i++) {
-            matrix[i][i]=1;
-            matrix[i][size-1-i]=1;
+        int size = 3;
+        int[][] matrix = new int[size][size];
+        for (int i = 0; i < size; i++) {
+            matrix[i][i] = 1;
+            matrix[i][size - 1 - i] = 1;
         }
         for (int i = 0; i < size; i++) {
-         System.out.println(Arrays.toString(matrix[i]));
+            System.out.println(Arrays.toString(matrix[i]));
         }
     }
+
     public static int[] methodTwoArgument(int len, int initialValue) {
-        int [] arr=new int[len];
-        for(int i=0; i<arr.length; i++) {
-            arr[i]=initialValue;
+        int[] arr = new int[len];
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = initialValue;
         }
         return arr;
     }
